@@ -1,14 +1,4 @@
 {
-  "photos": {
-    "hero": "",
-    "patio": "",
-    "d1": "",
-    "d2": "",
-    "d3": "",
-    "d4": "",
-    "d5": "",
-    "table": ""
-  },
   "textes": {
     "n1": {
       "fr": "Le lieu",
@@ -198,9 +188,6 @@
     }
   },
   "reseaux": {
-    "instagram": "",
-    "facebook": "",
-    "tiktok": "",
-    "strava": ""
+    "instagram": "https://www.instagram.com/"
   }
 }
