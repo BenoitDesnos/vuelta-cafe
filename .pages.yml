@@ -1,0 +1,559 @@
+media:
+  input: images
+  output: images
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+content:
+- name: site
+  label: Le site
+  type: file
+  path: content.json
+  format: json
+  fields:
+  - name: photos
+    label: Photos
+    type: object
+    fields:
+    - name: hero
+      label: Photo d'accueil
+      type: image
+    - name: patio
+      label: Patio
+      type: image
+    - name: d1
+      label: Plat 1
+      type: image
+    - name: d2
+      label: Plat 2
+      type: image
+    - name: d3
+      label: Plat 3
+      type: image
+    - name: d4
+      label: Plat 4
+      type: image
+    - name: d5
+      label: Plat 5
+      type: image
+    - name: table
+      label: Table partagée
+      type: image
+  - name: textes
+    label: Textes
+    type: object
+    fields:
+    - name: n1
+      label: 'Menu : le lieu'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: n2
+      label: 'Menu : la cuisine'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: n3
+      label: 'Menu : à vélo'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: n4
+      label: 'Menu et titre : infos pratiques'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: hero
+      label: Accroche d'accueil
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: book
+      label: Bouton réserver
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: h1
+      label: Titre du chêne
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: t1
+      label: Texte du chêne
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: text
+      - name: en
+        label: EN
+        type: text
+      - name: es
+        label: ES
+        type: text
+      - name: ca
+        label: CA
+        type: text
+    - name: h2
+      label: Titre du patio
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: t2
+      label: Texte du patio
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: text
+      - name: en
+        label: EN
+        type: text
+      - name: es
+        label: ES
+        type: text
+      - name: ca
+        label: CA
+        type: text
+    - name: h3
+      label: Titre de la carte
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: t3
+      label: Texte de la carte
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: text
+      - name: en
+        label: EN
+        type: text
+      - name: es
+        label: ES
+        type: text
+      - name: ca
+        label: CA
+        type: text
+    - name: d1
+      label: 'Plat 1 : nom'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d1t
+      label: 'Plat 1 : description'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d2
+      label: 'Plat 2 : nom'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d2t
+      label: 'Plat 2 : description'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d3
+      label: 'Plat 3 : nom'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d3t
+      label: 'Plat 3 : description'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d4
+      label: 'Plat 4 : nom'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d4t
+      label: 'Plat 4 : description'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d5
+      label: 'Plat 5 : nom'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: d5t
+      label: 'Plat 5 : description'
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: h4
+      label: Phrase sur le partage
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: h5
+      label: Titre vélo
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: t5
+      label: Texte vélo
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: text
+      - name: en
+        label: EN
+        type: text
+      - name: es
+        label: ES
+        type: text
+      - name: ca
+        label: CA
+        type: text
+    - name: i1
+      label: Intitulé adresse
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: i2
+      label: Intitulé horaires
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: foot
+      label: Pied de page
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: adresse
+      label: Adresse
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: horaires
+      label: Horaires
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+    - name: reservation
+      label: Réservation (téléphone ou e-mail)
+      type: object
+      fields:
+      - name: fr
+        label: FR
+        type: string
+      - name: en
+        label: EN
+        type: string
+      - name: es
+        label: ES
+        type: string
+      - name: ca
+        label: CA
+        type: string
+  - name: reseaux
+    label: Réseaux sociaux (adresse complète en https)
+    type: object
+    fields:
+    - name: instagram
+      label: Instagram
+      type: string
+    - name: facebook
+      label: Facebook
+      type: string
+    - name: tiktok
+      label: TikTok
+      type: string
+    - name: strava
+      label: Strava
+      type: string

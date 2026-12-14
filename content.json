@@ -1,0 +1,206 @@
+{
+  "photos": {
+    "hero": "",
+    "patio": "",
+    "d1": "",
+    "d2": "",
+    "d3": "",
+    "d4": "",
+    "d5": "",
+    "table": ""
+  },
+  "textes": {
+    "n1": {
+      "fr": "Le lieu",
+      "en": "The place",
+      "es": "El lugar",
+      "ca": "El lloc"
+    },
+    "n2": {
+      "fr": "La cuisine",
+      "en": "Food",
+      "es": "Cocina",
+      "ca": "Cuina"
+    },
+    "n3": {
+      "fr": "À vélo",
+      "en": "By bike",
+      "es": "En bici",
+      "ca": "En bici"
+    },
+    "n4": {
+      "fr": "Infos pratiques",
+      "en": "Visit us",
+      "es": "Información",
+      "ca": "Informació"
+    },
+    "hero": {
+      "fr": "Café, cuisine et grand air, à l’ombre du chêne.",
+      "en": "Coffee, food and fresh air in the shade of the oak.",
+      "es": "Café, cocina y aire libre a la sombra del roble.",
+      "ca": "Cafè, cuina i aire lliure a l’ombra del roure."
+    },
+    "book": {
+      "fr": "Réserver une table",
+      "en": "Book a table",
+      "es": "Reservar mesa",
+      "ca": "Reservar taula"
+    },
+    "h1": {
+      "fr": "Tout tourne autour du chêne",
+      "en": "Everything turns around the oak",
+      "es": "Todo gira en torno al roble",
+      "ca": "Tot gira al voltant del roure"
+    },
+    "t1": {
+      "fr": "Un café-restaurant français de 50 couverts : 25 à l’intérieur, 25 dehors, réunis autour d’un patio. Du bois, des matières naturelles et le temps de rester.",
+      "en": "A French café-restaurant with 50 seats, 25 inside and 25 outside, gathered around a patio. Wood, natural materials and time to linger.",
+      "es": "Un café-restaurante francés con 50 plazas, 25 dentro y 25 fuera, en torno a un patio. Madera, materiales naturales y tiempo para quedarse.",
+      "ca": "Un cafè-restaurant francès de 50 places, 25 a dins i 25 a fora, al voltant d’un pati. Fusta, materials naturals i temps per quedar-s’hi."
+    },
+    "h2": {
+      "fr": "Le patio",
+      "en": "The patio",
+      "es": "El patio",
+      "ca": "El pati"
+    },
+    "t2": {
+      "fr": "Un point de rencontre, du premier café au dernier verre.",
+      "en": "A meeting point, from the first coffee to the last glass.",
+      "es": "Un punto de encuentro, del primer café a la última copa.",
+      "ca": "Un punt de trobada, del primer cafè a l’última copa."
+    },
+    "h3": {
+      "fr": "À table",
+      "en": "At the table",
+      "es": "A la mesa",
+      "ca": "A taula"
+    },
+    "t3": {
+      "fr": "Une cuisine généreuse, à partager. Plats présentés à titre d’exemple.",
+      "en": "Generous food made for sharing. Sample dishes shown.",
+      "es": "Cocina generosa para compartir. Platos de ejemplo.",
+      "ca": "Cuina generosa per compartir. Plats d’exemple."
+    },
+    "d1": {
+      "fr": "Œuf parfait",
+      "en": "Slow-cooked egg",
+      "es": "Huevo a baja temperatura",
+      "ca": "Ou a baixa temperatura"
+    },
+    "d1t": {
+      "fr": "Champignons et herbes fraîches",
+      "en": "Mushrooms and fresh herbs",
+      "es": "Setas y hierbas frescas",
+      "ca": "Bolets i herbes fresques"
+    },
+    "d2": {
+      "fr": "Légumes du marché",
+      "en": "Market vegetables",
+      "es": "Verduras de mercado",
+      "ca": "Verdures de mercat"
+    },
+    "d2t": {
+      "fr": "Rôtis, huile d’olive",
+      "en": "Roasted, with olive oil",
+      "es": "Asadas, con aceite de oliva",
+      "ca": "Rostides, amb oli d’oliva"
+    },
+    "d3": {
+      "fr": "Tarte de saison",
+      "en": "Seasonal tart",
+      "es": "Tarta de temporada",
+      "ca": "Pastís de temporada"
+    },
+    "d3t": {
+      "fr": "Fruits du moment",
+      "en": "Fruit of the moment",
+      "es": "Fruta del momento",
+      "ca": "Fruita del moment"
+    },
+    "d4": {
+      "fr": "Poisson du jour",
+      "en": "Catch of the day",
+      "es": "Pescado del día",
+      "ca": "Peix del dia"
+    },
+    "d4t": {
+      "fr": "Sauce vierge",
+      "en": "Sauce vierge",
+      "es": "Salsa virgen",
+      "ca": "Salsa verge"
+    },
+    "d5": {
+      "fr": "Café et douceurs",
+      "en": "Coffee and treats",
+      "es": "Café y dulces",
+      "ca": "Cafè i dolços"
+    },
+    "d5t": {
+      "fr": "Pour la pause",
+      "en": "For a break",
+      "es": "Para hacer una pausa",
+      "ca": "Per fer una pausa"
+    },
+    "h4": {
+      "fr": "Prenez le temps. Partagez.",
+      "en": "Take your time. Share.",
+      "es": "Tómate tu tiempo. Comparte.",
+      "ca": "Pren-te el temps. Comparteix."
+    },
+    "h5": {
+      "fr": "Posez le vélo, restez un moment",
+      "en": "Park your bike, stay a while",
+      "es": "Aparca la bici y quédate",
+      "ca": "Aparca la bici i queda’t"
+    },
+    "t5": {
+      "fr": "Un parking vélo soigné vous attend. En cuissard, en famille ou à pied, tout le monde est le bienvenu.",
+      "en": "A well-kept bike park awaits. In cycling kit, with family or on foot, everyone is welcome.",
+      "es": "Te espera un aparcabicis cuidado. En culotte, en familia o a pie, todo el mundo es bienvenido.",
+      "ca": "T’espera un aparcabicis cuidat. Amb culot, en família o a peu, tothom és benvingut."
+    },
+    "i1": {
+      "fr": "Adresse",
+      "en": "Address",
+      "es": "Dirección",
+      "ca": "Adreça"
+    },
+    "i2": {
+      "fr": "Horaires",
+      "en": "Opening hours",
+      "es": "Horario",
+      "ca": "Horari"
+    },
+    "foot": {
+      "fr": "Nature, convivialité, liberté.",
+      "en": "Nature, conviviality, freedom.",
+      "es": "Naturaleza, convivencia, libertad.",
+      "ca": "Natura, convivència, llibertat."
+    },
+    "adresse": {
+      "fr": "Bientôt communiqué",
+      "en": "Coming soon",
+      "es": "Próximamente",
+      "ca": "Aviat"
+    },
+    "horaires": {
+      "fr": "Bientôt communiqué",
+      "en": "Coming soon",
+      "es": "Próximamente",
+      "ca": "Aviat"
+    },
+    "reservation": {
+      "fr": "Bientôt communiqué",
+      "en": "Coming soon",
+      "es": "Próximamente",
+      "ca": "Aviat"
+    }
+  },
+  "reseaux": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "strava": ""
+  }
+}

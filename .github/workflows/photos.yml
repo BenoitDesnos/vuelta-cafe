@@ -1,0 +1,23 @@
+name: Compresser les photos
+on:
+  push:
+    paths: ['images/**']
+permissions:
+  contents: write
+  pages: write
+jobs:
+  resize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
+          find images -type f -size +500k \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) -exec mogrify -auto-orient -resize '2000x2000>' -strip -quality 82 {} +
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add images
+          git diff --cached --quiet && exit 0
+          git commit -m "Photos compressées" && git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
