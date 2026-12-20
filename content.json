@@ -1,4 +1,7 @@
 {
+  "photos": {
+    "hero": "images/IMG_20261220_124228.jpg"
+  },
   "textes": {
     "n1": {
       "fr": "Le lieu",
